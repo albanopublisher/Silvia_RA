@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 0,
+    "width": 1776,
+    "height": 2368,
+    "isRotated": false,
+    "originalWidth": 1776,
+    "originalHeight": 2368
+  },
+  "imagePath": "image-targets/obra_centrada_luminance.png",
+  "metadata": null,
+  "name": "obra_centrada",
+  "resources": {
+    "originalImage": "obra_centrada_original.png",
+    "croppedImage": "obra_centrada_cropped.png",
+    "thumbnailImage": "obra_centrada_thumbnail.png",
+    "luminanceImage": "obra_centrada_luminance.png"
+  },
+  "created": 1797887007180,
+  "updated": 1797887007180
+}
